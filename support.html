@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | Cal's Custom Computers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="support.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <div class="titlelogo">
+            <a id="logo_link" href="index.html">
+                <img class="logo" src="computer.svg" alt="Cal's PC's logo">
+            </a>
+            <span class="title">Cal's Custom Computers</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="computers.html">Computers</a>
+            <a href="customize.html">Customize</a>
+            <a href="support.html" class="active">Support</a>
+        </nav>
+    </header>
+    <main class="support-page">
+        <section class="support-hero">
+            <div class="support-hero-text">
+                <span class="badge">Local Bench &amp; Upgrade Guidance</span>
+                <h1>Friendly local help, every step of the way.</h1>
+                <p>
+                    Not sure where to start with an upgrade, troubleshooting issue, or new setup? Our local shop team walks you through compatibility checks, hands-on installation safety, warranty coverage, and flexible payment options—no tech jargon required.
+                </p>
+                <div class="hero-actions">
+                    <a href="#quote-form" class="btn-primary">Ask a Local Tech</a>
+                    <a href="#compatibility-tips" class="btn-secondary">Read Upgrade Guides</a>
+                </div>
+            </div>
+            <figure class="support-feature-photo">
+                <img src="local-support.webp" alt="Friendly local technician helping a customer at the shop counter">
+                <figcaption>
+                    <strong>In-Person Bench Support:</strong> Bring your tower or parts list by the shop—we double-check specs and answer questions before you spend a dime.
+                </figcaption>
+            </figure>
+        </section>
+        <section id="compatibility-tips" class="support-resources">
+            <div class="section-heading">
+                <h2>Compatibility, Upgrade Tips &amp; Coverage</h2>
+                <p>Use this pre-flight check, safety guide, and coverage overview before opening your side panel.</p>
+            </div>
+            <div class="resources-grid">
+                <article class="support-card">
+                    <h3>Pre-Upgrade Compatibility Checklist</h3>
+                    <ul class="checklist">
+                        <li>
+                            <strong>Motherboard &amp; RAM Generation:</strong> Confirm whether your board uses DDR4 or DDR5 memory and check how many open DIMM slots remain.
+                        </li>
+                        <li>
+                            <strong>Storage Interface &amp; Form Factor:</strong> Verify if your board has an open M.2 NVMe slot or requires a 2.5-inch SATA cable and drive bay.
+                        </li>
+                        <li>
+                            <strong>Power Supply (PSU) Headroom:</strong> Check total wattage and available 8-pin PCIe cables before upgrading to a higher-tier graphics card.
+                        </li>
+                        <li>
+                            <strong>Case Clearance:</strong> Measure GPU length and CPU cooler height against your case specifications so the side panel closes cleanly.
+                        </li>
+                        <li>
+                            <strong>BIOS &amp; Driver Readiness:</strong> Update your motherboard BIOS before swapping in a newer-generation processor.
+                        </li>
+                    </ul>
+                </article>
+                <article class="support-card">
+                    <h3>Beginner-Friendly Upgrade Tips</h3>
+                    <figure class="inline-guide-photo">
+                        <img src="ram-install.webp" alt="Hands safely installing RAM sticks into a desktop motherboard">
+                        <figcaption>
+                            <strong>Safe Installation First:</strong> Always flip the power supply switch off, unplug the wall cable, and ground yourself on the unpainted metal chassis before touching memory or storage modules.
+                        </figcaption>
+                    </figure>
+                    <ul class="tips-list">
+                        <li><strong>Start with RAM or SSDs:</strong> Memory and storage upgrades give the biggest everyday speed boost and snap into keyed slots that only fit one way.</li>
+                        <li><strong>Take a "Before" Photo:</strong> Snap a quick picture of your cables before unplugging anything so reassembly is stress-free.</li>
+                        <li><strong>Never Force a Connector:</strong> If a stick of RAM or power plug resists, pause and check the alignment notch—gentle, even pressure is all it takes.</li>
+                    </ul>
+                </article>
+                <article class="support-card policy-card-column">
+                    <h3>Warranty &amp; Financing Overview</h3>
+                    <p class="policy-lead">Straightforward local coverage and flexible payment options built around student and family budgets.</p>
+
+                    <h4>Warranty Coverage</h4>
+                    <ul class="checklist">
+                        <li><strong>2-Year Parts &amp; Labor Coverage:</strong> Protection against hardware defects on all Cal's Custom Computers builds.</li>
+                        <li><strong>Free Local Diagnostics:</strong> If something acts up, bring it in—we test and isolate the issue on our bench at no charge.</li>
+                        <li><strong>Manufacturer Pass-Through:</strong> Individual parts purchased over the counter retain their OEM warranties, and we help handle RMA paperwork.</li>
+                    </ul>
+                    <h4>Financing Options</h4>
+                    <ul class="checklist">
+                        <li><strong>0% APR for 6 Months:</strong> Available on qualifying builds and upgrade bundles over $499 when paid within the promotional window.</li>
+                        <li><strong>Low Monthly Installments:</strong> Spread larger builds across 12 or 24 predictable monthly payments with no prepayment penalties.</li>
+                        <li><strong>Instant In-Shop Pre-Qualification:</strong> Check your rate in under two minutes with a soft credit inquiry that will not affect your score.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <section id="quote-form" class="quote-section">
+            <div class="quote-container">
+                <div class="quote-intro">
+                    <h2>Request Support or a Personalized Quote</h2>
+                    <p>
+                        Tell us what computer you have—or what you want to accomplish—and a local technician will reply with compatible part recommendations, labor estimates, or troubleshooting next steps.
+                    </p>
+                </div>
+                <form class="support-form" action="#" method="post">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="full-name">Your Name</label>
+                            <input type="text" id="full-name" name="full-name" placeholder="Alex Rivera" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="help-type">How Can We Help?</label>
+                            <select id="help-type" name="help-type">
+                                <option value="compatibility">Check Part Compatibility</option>
+                                <option value="upgrade-quote">Upgrade &amp; Installation Quote</option>
+                                <option value="troubleshooting">Local Repair / Troubleshooting</option>
+                                <option value="warranty-financing">Warranty or Financing Question</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="current-pc">Current PC Model or Specs (Optional)</label>
+                            <input type="text" id="current-pc" name="current-pc" placeholder="e.g., Student PC, Dell OptiPlex, or custom build">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="details">Tell Us What You're Looking For</label>
+                        <textarea id="details" name="details" rows="4" placeholder="Share what games or school software you run, your target budget, or any issues you're noticing..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Support Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="links">
+            <a href="computers.html">Browse Computers</a>
+            <a href="support.html">Request a quote</a>
+            <a href="support.html">Warrenty</a>
+            <a href="support.html">Financing</a>
+            <a href="support.html">Contact</a>
+        </p>
+        <p class="copyright">
+            <a href="mailto:cal@calspc.com">Email: cal@calspcs.com</a> 
+            <br>&copy;2026 Cal's Custom Computers. All rights reserved.
+        </p>
+    </footer>
+</body>
+</html>
